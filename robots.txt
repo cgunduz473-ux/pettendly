@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cgunduz473-ux.github.io/pettendly/sitemap.xml
